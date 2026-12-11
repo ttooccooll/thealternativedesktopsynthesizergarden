@@ -16,6 +16,7 @@ Each instrument lives on its own subdomain:
 - [Equal Justice](https://equaljustice.thealternativedesktopsynthesizer.garden) — Hybrid tuning: an equal-tempered ground note with just-intonation overtones
 - [Hailstone Harmonics](https://hailstoneharmonics.thealternativedesktopsynthesizer.garden) — The Collatz conjecture sonified: every hailstone sequence resolves to the tonic
 - [Poly Molly](https://polymolly.thealternativedesktopsynthesizer.garden) — Polyrhythmic synthesized drum machine
+- [Crosshatch](https://crosshatch.thealternativedesktopsynthesizer.garden) — A studio for polyrhythmic, microtonal pop
 
 ## Features
 

@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Alternative Desktop Synthesizer Garden</title>
-  <meta name="description" content="A curated garden of experimental desktop-native synthesizer instruments. Free to use, free to modify, and free to inspire. Discover QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, and Poly Molly.">
-  <meta name="keywords" content="synthesizer, synth, desktop music, experimental music, web audio, digital audio, music production, free synth, browser synth, QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, Poly Molly, drum machine, polyrhythm, Collatz conjecture, sonification">
+  <meta name="description" content="A curated garden of experimental desktop-native synthesizer instruments. Free to use, free to modify, and free to inspire. Discover QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, Poly Molly, and Crosshatch.">
+  <meta name="keywords" content="synthesizer, synth, desktop music, experimental music, web audio, digital audio, music production, free synth, browser synth, QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, Poly Molly, Crosshatch, drum machine, polyrhythm, Collatz conjecture, sonification, microtonal, DAW">
   <meta name="author" content="Jason Branscum">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://thealternativedesktopsynthesizer.garden/">
@@ -52,7 +52,7 @@
     "name": "Synthesizer Instruments",
     "description": "Experimental desktop synthesizers available in the garden",
     "url": "https://thealternativedesktopsynthesizer.garden/#instruments",
-    "numberOfItems": 6,
+    "numberOfItems": 7,
     "itemListOrder": "https://schema.org/ItemListOrderUnordered",
     "itemListElement": [
       {
@@ -113,6 +113,16 @@
           "name": "Poly Molly",
           "url": "https://polymolly.thealternativedesktopsynthesizer.garden",
           "description": "A polyrhythmic synthesized drum machine that plays in multiple time signatures."
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Crosshatch",
+          "url": "https://crosshatch.thealternativedesktopsynthesizer.garden",
+          "description": "A studio for polyrhythmic, microtonal pop: any tuning on any track, and lanes that run in their own meters."
         }
       }
     ]
@@ -501,6 +511,13 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 2.5rem;
+    }
+
+    /* A card left alone in the last row sits in the middle column */
+    @media (min-width: 901px) {
+      .instrument-card:last-child:nth-child(3n + 1) {
+        grid-column: 2;
+      }
     }
 
     .instrument-card {
@@ -1240,6 +1257,12 @@
           <h3>Poly Molly</h3>
           <p>A polyrhythmic synthesized drum machine that plays in more time signatures than you can count on both hands. And maybe some feet. Set your ratios, hit start, and try not to think about the existential implications of a hi-hat existing in 7/4 while the kick is in 4/4. Your brain will adjust. Probably.</p>
           <span class="instrument-tag">Polyrhythmic Drums</span>
+        </a>
+        <a href="https://crosshatch.thealternativedesktopsynthesizer.garden" class="instrument-card fade-in" target="_blank" rel="noopener">
+          <img src="crosshatch screenshot.png" alt="Crosshatch" class="instrument-screenshot" width="1200" height="864" loading="lazy" decoding="async">
+          <h3>Crosshatch</h3>
+          <p>A whole studio, for when one strange instrument isn't enough. Every track gets its own tuning and every lane its own meter, with synths from vintage analog to bowed strings and spectral clouds. Write nu-disco in 7/4 in Equal Justice's tuning, then export MIDI that keeps every microtonal bend. Twelve-tone pop works too, if you insist. Every garden needs a greenhouse.</p>
+          <span class="instrument-tag">Microtonal Studio</span>
         </a>
       </div>
     </div>
