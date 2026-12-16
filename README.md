@@ -18,6 +18,7 @@ Each instrument lives on its own subdomain:
 - [Poly Molly](https://polymolly.thealternativedesktopsynthesizer.garden) — Polyrhythmic synthesized drum machine
 - [Crosshatch](https://crosshatch.thealternativedesktopsynthesizer.garden) — A studio for polyrhythmic, microtonal pop
 - [Peer Pressure](https://peerpressure.thealternativedesktopsynthesizer.garden) — A drum machine with no clock: rhythm as the consensus of coupled oscillators
+- [Volunteers](https://volunteers.thealternativedesktopsynthesizer.garden) — A heterophony synth: you play a tune and a group of voices plays along, each with its own timing and ornaments
 
 ## Features
 
