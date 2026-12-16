@@ -17,6 +17,7 @@ Each instrument lives on its own subdomain:
 - [Hailstone Harmonics](https://hailstoneharmonics.thealternativedesktopsynthesizer.garden) — The Collatz conjecture sonified: every hailstone sequence resolves to the tonic
 - [Poly Molly](https://polymolly.thealternativedesktopsynthesizer.garden) — Polyrhythmic synthesized drum machine
 - [Crosshatch](https://crosshatch.thealternativedesktopsynthesizer.garden) — A studio for polyrhythmic, microtonal pop
+- [Peer Pressure](https://peerpressure.thealternativedesktopsynthesizer.garden) — A drum machine with no clock: rhythm as the consensus of coupled oscillators
 
 ## Features
 

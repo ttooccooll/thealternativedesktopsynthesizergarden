@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Alternative Desktop Synthesizer Garden</title>
-  <meta name="description" content="A curated garden of experimental desktop-native synthesizer instruments. Free to use, free to modify, and free to inspire. Discover QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, Poly Molly, and Crosshatch.">
-  <meta name="keywords" content="synthesizer, synth, desktop music, experimental music, web audio, digital audio, music production, free synth, browser synth, QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, Poly Molly, Crosshatch, drum machine, polyrhythm, Collatz conjecture, sonification, microtonal, DAW">
+  <meta name="description" content="A curated garden of experimental desktop-native synthesizer instruments. Free to use, free to modify, and free to inspire. Discover QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, Poly Molly, Crosshatch, and Peer Pressure.">
+  <meta name="keywords" content="synthesizer, synth, desktop music, experimental music, web audio, digital audio, music production, free synth, browser synth, QWERTY Tempered, Window Candy, Labyrinth, Equal Justice, Hailstone Harmonics, Poly Molly, Crosshatch, Peer Pressure, drum machine, polyrhythm, Collatz conjecture, sonification, microtonal, DAW, firefly synchronization, coupled oscillators, emergent rhythm">
   <meta name="author" content="Jason Branscum">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://thealternativedesktopsynthesizer.garden/">
@@ -52,7 +52,7 @@
     "name": "Synthesizer Instruments",
     "description": "Experimental desktop synthesizers available in the garden",
     "url": "https://thealternativedesktopsynthesizer.garden/#instruments",
-    "numberOfItems": 7,
+    "numberOfItems": 8,
     "itemListOrder": "https://schema.org/ItemListOrderUnordered",
     "itemListElement": [
       {
@@ -123,6 +123,16 @@
           "name": "Crosshatch",
           "url": "https://crosshatch.thealternativedesktopsynthesizer.garden",
           "description": "A studio for polyrhythmic, microtonal pop: any tuning on any track, and lanes that run in their own meters."
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "Peer Pressure",
+          "url": "https://peerpressure.thealternativedesktopsynthesizer.garden",
+          "description": "A drum machine with no clock: each voice is a population of pulse-coupled oscillators, and the beat is the consensus they reach."
         }
       }
     ]
@@ -513,10 +523,24 @@
       gap: 2.5rem;
     }
 
-    /* A card left alone in the last row sits in the middle column */
+    /* Cards left over in the last row sit in the middle: on wide screens the
+       grid has six columns, every card spans two, and the leftovers start one
+       column in (one card alone, or two cards together) */
     @media (min-width: 901px) {
+      .instruments-grid {
+        grid-template-columns: repeat(6, 1fr);
+      }
+
+      .instrument-card {
+        grid-column: span 2;
+      }
+
       .instrument-card:last-child:nth-child(3n + 1) {
-        grid-column: 2;
+        grid-column: 3 / span 2;
+      }
+
+      .instrument-card:nth-last-child(2):nth-child(3n + 1) {
+        grid-column: 2 / span 2;
       }
     }
 
@@ -1263,6 +1287,12 @@
           <h3>Crosshatch</h3>
           <p>A whole studio, for when one strange instrument isn't enough. Every track gets its own tuning and every lane its own meter, with synths from vintage analog to bowed strings and spectral clouds. Write nu-disco in 7/4 in Equal Justice's tuning, then export MIDI that keeps every microtonal bend. Twelve-tone pop works too, if you insist. Every garden needs a greenhouse.</p>
           <span class="instrument-tag">Microtonal Studio</span>
+        </a>
+        <a href="https://peerpressure.thealternativedesktopsynthesizer.garden" class="instrument-card fade-in" target="_blank" rel="noopener">
+          <img src="peer pressure screenshot.png" alt="Peer Pressure" class="instrument-screenshot" width="800" height="575" loading="lazy" decoding="async">
+          <h3>Peer Pressure</h3>
+          <p>A drum machine with no clock. Each voice is a population of coupled oscillators with its own idea of the tempo, and the beat is the consensus they reach. Raise the pressure and they lock into a groove; lower it and they drift apart. Offbeat voices find the backbeat on their own. Tap a tempo and they follow it, then slowly forget. Anchors hold a tempo nothing can move.</p>
+          <span class="instrument-tag">Clockless Drums</span>
         </a>
       </div>
     </div>

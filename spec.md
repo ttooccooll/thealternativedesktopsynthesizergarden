@@ -22,6 +22,7 @@ thealternativedesktopsynthesizergarden/
   hailstone harmonics screenshot.png # Hailstone Harmonics instrument card screenshot
   Poly Molly Screenshot.png    # Poly Molly instrument card screenshot
   crosshatch screenshot.png    # Crosshatch instrument card screenshot
+  peer pressure screenshot.png # Peer Pressure instrument card screenshot
   spec.md             # This file
   README.md           # Project readme
 ```
@@ -69,7 +70,7 @@ Below-the-fold images use `loading="lazy"` and `decoding="async"`; instrument sc
 - Background gradient transitions from sky-black to sky-light
 
 ### 3. Instruments ("Behold, the Fruits of our Labor")
-- Seven instrument cards in a grid, each linking to its subdomain:
+- Eight instrument cards in a grid, each linking to its subdomain:
 
 | Card | Name | Subdomain | Description | Tag |
 |------|------|-----------|-------------|-----|
@@ -80,10 +81,11 @@ Below-the-fold images use `loading="lazy"` and `decoding="async"`; instrument sc
 | 5 | Hailstone Harmonics | hailstoneharmonics.thealternativedesktopsynthesizer.garden | The Collatz conjecture, played as music. Halve an even number and the melody falls; triple an odd one and add one, and it leaps. Every number ever tested comes home to 1, the tonic, and nobody in nearly ninety years has managed to prove why. We couldn't either, but we did make it sound pretty. Hail is bad for gardens. | Sonified Math |
 | 6 | Poly Molly | polymolly.thealternativedesktopsynthesizer.garden | A polyrhythmic synthesized drum machine that plays in more time signatures than you can count on both hands. And maybe some feet. Set your ratios, hit start, and try not to think about the existential implications of a hi-hat existing in 7/4 while the kick is in 4/4. Your brain will adjust. Probably. | Polyrhythmic Drums |
 | 7 | Crosshatch | crosshatch.thealternativedesktopsynthesizer.garden | A whole studio, for when one strange instrument isn't enough. Every track gets its own tuning and every lane its own meter, with synths from vintage analog to bowed strings and spectral clouds. Write nu-disco in 7/4 in Equal Justice's tuning, then export MIDI that keeps every microtonal bend. Twelve-tone pop works too, if you insist. Every garden needs a greenhouse. | Microtonal Studio |
+| 8 | Peer Pressure | peerpressure.thealternativedesktopsynthesizer.garden | A drum machine with no clock. Each voice is a population of coupled oscillators with its own idea of the tempo, and the beat is the consensus they reach. Raise the pressure and they lock into a groove; lower it and they drift apart. Offbeat voices find the backbeat on their own. Tap a tempo and they follow it, then slowly forget. Anchors hold a tempo nothing can move. | Clockless Drums |
 
 - Each card has a full-width screenshot with triple-layered flamboyant border (inner gold gradient, dark outer frame, outermost gold gradient)
 - Screenshots at 55% opacity by default, fully opaque on hover
-- Three columns on wide screens (one below 900px); a card left alone in the last row sits in the middle column
+- Three columns on wide screens (one below 900px); cards left over in the last row are centred (one alone in the middle column, two shifted half a column in)
 - Hover effects: lift (-8px), gold border glow, radial gradient overlay, gold top-line reveal, heading color change, paragraph text shifts to gold-light with 2px lift
 - Background gradient transitioning from sky-light to transparent
 
