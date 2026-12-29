@@ -24,6 +24,7 @@ thealternativedesktopsynthesizergarden/
   crosshatch screenshot.png    # Crosshatch instrument card screenshot
   peer pressure screenshot.png # Peer Pressure instrument card screenshot
   volunteers screenshot.png    # Volunteers instrument card screenshot
+  ownwake screenshot.png       # Ownwake instrument card screenshot
   spec.md             # This file
   README.md           # Project readme
 ```
@@ -71,7 +72,7 @@ Below-the-fold images use `loading="lazy"` and `decoding="async"`; instrument sc
 - Background gradient transitions from sky-black to sky-light
 
 ### 3. Instruments ("Behold, the Fruits of our Labor")
-- Nine instrument cards in a grid, each linking to its subdomain:
+- Ten instrument cards in a grid, each linking to its subdomain:
 
 | Card | Name | Subdomain | Description | Tag |
 |------|------|-----------|-------------|-----|
@@ -84,6 +85,7 @@ Below-the-fold images use `loading="lazy"` and `decoding="async"`; instrument sc
 | 7 | Crosshatch | crosshatch.thealternativedesktopsynthesizer.garden | A whole studio, for when one strange instrument isn't enough. Every track gets its own tuning and every lane its own meter, with synths from vintage analog to bowed strings and spectral clouds. Write nu-disco in 7/4 in Equal Justice's tuning, then export MIDI that keeps every microtonal bend. Twelve-tone pop works too, if you insist. Every garden needs a greenhouse. | Microtonal Studio |
 | 8 | Peer Pressure | peerpressure.thealternativedesktopsynthesizer.garden | A drum machine with no clock. Each voice is a population of coupled oscillators with its own idea of the tempo, and the beat is the consensus they reach. Raise the pressure and they lock into a groove; lower it and they drift apart. Offbeat voices find the backbeat on their own. Tap a tempo and they follow it, then slowly forget. Anchors hold a tempo nothing can move. | Clockless Drums |
 | 9 | Volunteers | volunteers.thealternativedesktopsynthesizer.garden | A heterophony synth. You play a tune and a group of voices plays along, each with its own timing and ornaments: one slides up into each note, one sings an octave down and half a beat behind, one whistles grace notes and trills, one plucks. Hold a note and a chord forms from its overtones. Pause and they sing your phrase back. Play it from a MIDI keyboard or the computer keyboard, in 53 modes and scales. | Heterophony Synth |
+| 10 | Ownwake | ownwake.thealternativedesktopsynthesizer.garden | Every note is a droplet on a pool of liquid, shoved around by the ripples it has already made. That's its own wake, hence the name. Seven pads play the chords of your key and glide from one to the next, and Borrow swaps major for minor when the chorus needs to hurt. Drag across the water to sing a tune on top, then loop it. Turn Memory up and the water starts holding grudges. No towel required. | Droplet Synth |
 
 - Each card has a full-width screenshot with triple-layered flamboyant border (inner gold gradient, dark outer frame, outermost gold gradient)
 - Screenshots at 55% opacity by default, fully opaque on hover
