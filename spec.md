@@ -26,6 +26,7 @@ thealternativedesktopsynthesizergarden/
   volunteers screenshot.png    # Volunteers instrument card screenshot
   ownwake screenshot.png       # Ownwake instrument card screenshot
   critical band screenshot.png # Critical Band instrument card screenshot
+  solid solution screenshot.png # Solid Solution instrument card screenshot
   spec.md             # This file
   README.md           # Project readme
 ```
@@ -73,7 +74,7 @@ Below-the-fold images use `loading="lazy"` and `decoding="async"`; instrument sc
 - Background gradient transitions from sky-black to sky-light
 
 ### 3. Instruments ("Behold, the Fruits of our Labor")
-- Eleven instrument cards in a grid, each linking to its subdomain:
+- Twelve instrument cards in a grid, each linking to its subdomain:
 
 | Card | Name | Subdomain | Description | Tag |
 |------|------|-----------|-------------|-----|
@@ -88,6 +89,7 @@ Below-the-fold images use `loading="lazy"` and `decoding="async"`; instrument sc
 | 9 | Volunteers | volunteers.thealternativedesktopsynthesizer.garden | A heterophony synth. You play a tune and a group of voices plays along, each with its own timing and ornaments: one slides up into each note, one sings an octave down and half a beat behind, one whistles grace notes and trills, one plucks. Hold a note and a chord forms from its overtones. Pause and they sing your phrase back. Play it from a MIDI keyboard or the computer keyboard, in 53 modes and scales. | Heterophony Synth |
 | 10 | Ownwake | ownwake.thealternativedesktopsynthesizer.garden | We dug a pond and it started making noise. Every note is a droplet running in circles, knocked around by waves it made itself. Relatable. The pads play chords that slosh politely into each other, and you can drag across the water to sing over them like a haunted canoe. Turn up Memory and the pond remembers everything you've ever played and brings it up at dinner. Is it relaxing? Until about 40%, yes. No lifeguard on duty. | Droplet Synth |
 | 11 | Critical Band | criticalband.thealternativedesktopsynthesizer.garden | A lead synth designed around your ears instead of asking them nicely. Hearing sorts sound into about forty bands, and two overtones crowding one band is where buzz comes from. So every note gets one overtone per band. Bright, no buzz. Hold a note and its octave, fifth, third and ninth wander off one at a time to their own spots between the speakers, until one finger is playing a chord. Lazy? Efficient. It only plays one note at a time, but it makes that note everyone's problem. | Psychoacoustic Lead |
+| 12 | Solid Solution | solidsolution.thealternativedesktopsynthesizer.garden | A pad and arpeggio synth with a chemistry set. Pick a substance: Epsom salt, urea, a few sulfates you last met in tenth grade. The measured spacings between the layers of its crystal become extra notes above the ones you play, so every chemical has its own harmony and none of them asked permission. Cool it and the overtones crystallise into still tones. Warm it and most of them dissolve and wander. Sodium sulfate changes crystal at 32 °C and trades its minor third for a major one, which is more character development than most synths get. Do not taste the instrument. | Chemistry Synth |
 
 - Each card has a full-width screenshot with triple-layered flamboyant border (inner gold gradient, dark outer frame, outermost gold gradient)
 - Screenshots at 55% opacity by default, fully opaque on hover

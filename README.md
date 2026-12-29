@@ -21,6 +21,7 @@ Each instrument lives on its own subdomain:
 - [Volunteers](https://volunteers.thealternativedesktopsynthesizer.garden) — A heterophony synth: you play a tune and a group of voices plays along, each with its own timing and ornaments
 - [Ownwake](https://ownwake.thealternativedesktopsynthesizer.garden) — Each note is a droplet on a pool of liquid, pushed around by the ripples it has already made
 - [Critical Band](https://criticalband.thealternativedesktopsynthesizer.garden) — A lead synth with one overtone in each band of hearing: bright without buzz, and a held note opens into a chord
+- [Solid Solution](https://solidsolution.thealternativedesktopsynthesizer.garden) — A pad and arpeggio synth whose overtones dissolve or crystallise, with six substances that each add their own notes from their crystal structure
 
 ## Features
 
