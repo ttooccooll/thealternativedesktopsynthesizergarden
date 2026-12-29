@@ -20,6 +20,7 @@ Each instrument lives on its own subdomain:
 - [Peer Pressure](https://peerpressure.thealternativedesktopsynthesizer.garden) — A drum machine with no clock: rhythm as the consensus of coupled oscillators
 - [Volunteers](https://volunteers.thealternativedesktopsynthesizer.garden) — A heterophony synth: you play a tune and a group of voices plays along, each with its own timing and ornaments
 - [Ownwake](https://ownwake.thealternativedesktopsynthesizer.garden) — Each note is a droplet on a pool of liquid, pushed around by the ripples it has already made
+- [Critical Band](https://criticalband.thealternativedesktopsynthesizer.garden) — A lead synth with one overtone in each band of hearing: bright without buzz, and a held note opens into a chord
 
 ## Features
 
