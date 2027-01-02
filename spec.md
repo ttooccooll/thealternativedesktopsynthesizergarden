@@ -119,7 +119,7 @@ Below-the-fold images use `loading="lazy"` and `decoding="async"`; instrument sc
 - Gold gradient overlay from bottom
 - Gold ornament line
 - Copyright: "The Alternative Desktop Synthesizer Garden - 2026"
-- "MADE BY JASONB" link to stacker.news/jasonb (plays plink on click)
+- "MADE BY jasonb" link to stacker.news/jasonb (plays plink on click)
 - Footer text lightens to gold on hover
 
 ## Visual Design
